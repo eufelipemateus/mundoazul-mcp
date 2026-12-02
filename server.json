@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eufelipemateus/mundoazul-mcp",
+  "title": "Mundo Azul",
+  "description": "Read-only access to public Mundo Azul posts, search, site info and subscription plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mundoazul.social",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mundoazul.social/mcp"
+    }
+  ]
+}
