@@ -3,12 +3,16 @@
   "name": "io.github.eufelipemateus/mundoazul-mcp",
   "title": "Mundo Azul",
   "description": "Read-only access to public Mundo Azul posts, search, site info and subscription plans.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://mundoazul.social",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mundoazul.social/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/eufelipemateus/mundoazul-mcp",
+    "source": "github"
+  }
 }
