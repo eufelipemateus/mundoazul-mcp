@@ -5,8 +5,9 @@ Official registry metadata for the public [Mundo Azul](https://mundoazul.social)
 - Endpoint: https://mundoazul.social/mcp
 - Transport: Streamable HTTP
 - Registry name: `io.github.eufelipemateus/mundoazul-mcp`
-- Implementation: [microblog-backend](https://github.com/eufelipemateus/microblog-backend)
-- Version: 1.0.0
+- Implementation: Mundo Azul backend (private)
+- Version: 1.0.1
+- Registry listing: [MCP Registry API](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.eufelipemateus%2Fmundoazul-mcp)
 
 ## Connect
 
@@ -21,6 +22,18 @@ For VS Code, add the following to `.vscode/mcp.json`:
     }
   }
 }
+```
+
+For Claude Code:
+
+```sh
+claude mcp add --transport http mundoazul https://mundoazul.social/mcp
+```
+
+For Codex:
+
+```sh
+codex mcp add mundoazul --url https://mundoazul.social/mcp
 ```
 
 For other remote MCP clients, use the endpoint directly with Streamable HTTP. No authentication is required.
