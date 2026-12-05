@@ -4,7 +4,7 @@
   "title": "Mundo Azul",
   "description": "Read-only access to public Mundo Azul posts, search, site info and subscription plans.",
   "version": "1.0.1",
-  "websiteUrl": "https://mundoazul.social",
+  "websiteUrl": "https://mundoazul.social/about",
   "remotes": [
     {
       "type": "streamable-http",
