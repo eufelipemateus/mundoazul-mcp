@@ -45,6 +45,7 @@ For other remote MCP clients, use the endpoint directly with Streamable HTTP. No
 | posts.list | List public posts and authorized previews |
 | posts.get | Retrieve a discoverable post |
 | posts.search | Search published content |
+| posts.trends | get last 24h trends posts |
 | subscriptions.list_plans | List public active plans |
 | site.info | Get public site information |
 
